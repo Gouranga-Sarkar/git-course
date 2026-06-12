@@ -1,2 +1,0 @@
-username = gou08
-password = sar04
